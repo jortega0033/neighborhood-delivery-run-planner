@@ -1,0 +1,7 @@
+[project]
+name = "neighborhood-delivery-run-planner"
+description = "Small local shop delivery planning"
+version = "0.1.0"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
